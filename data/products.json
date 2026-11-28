@@ -4,7 +4,7 @@
     "nameEn": "Geto Pick",
     "tagline": "2030 신혼부부를 위한 가성비 꿀템 큐레이션"
   },
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "pricePolicy": "표시 가격은 해당 판매처 상품 페이지에서 확인한 최대할인가(쿠폰·카드 할인 등 적용가)입니다.",
   "disclosure": "제휴 링크를 통해 구매 시 일정액의 수수료를 제공받습니다.",
   "categories": [
@@ -649,6 +649,38 @@
       ],
       "catLabel": "살림",
       "image": "assets/products/021.jpg",
+      "popular": false
+    },
+    {
+      "id": "022",
+      "name": "아토젯 온오프 항균 샤워기 + 리필필터 2팩, 화이트",
+      "model": "AJ 온오프 항균 샤워기",
+      "spec": "파워분사 · 벽면 장착 · 원형 헤드 260 x 80 mm · 온오프 버튼 · KC 위생안전기준인증 KCW-2020-0026 · 국내 생산",
+      "price": 30430,
+      "listPrice": 35800,
+      "discountNote": "쿠팡 와우 쿠폰할인가 30,430원 (정가 35,800원, 15% 할인)",
+      "priceNote": "2026-11-29 기준",
+      "category": "living",
+      "platform": "쿠팡",
+      "platformKey": "coupang",
+      "ctaLabel": "가격 확인하기",
+      "url": "https://link.coupang.com/a/i3K4MlfgHI",
+      "keywords": [
+        "아토젯",
+        "샤워기",
+        "필터샤워기",
+        "온오프샤워기",
+        "항균샤워기",
+        "샤워기필터",
+        "리필필터",
+        "녹물제거",
+        "수압상승",
+        "욕실용품",
+        "신혼집살림",
+        "이사준비"
+      ],
+      "catLabel": "살림",
+      "image": "assets/products/022.jpg",
       "popular": false
     }
   ],
