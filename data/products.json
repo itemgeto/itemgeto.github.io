@@ -682,6 +682,38 @@
       "catLabel": "살림",
       "image": "assets/products/022.jpg",
       "popular": false
+    },
+    {
+      "id": "023",
+      "name": "이노하우스 벨라헤링본 주방매트, 쿨그레이 + 화이트, 1개",
+      "model": "벨라헤링본 주방매트 대(46 x 124 cm)",
+      "spec": "PVC · 46 x 124 cm · 쿠션형 · 양면 사용(쿨그레이/화이트) · 미끄럼방지 · 국내 제조",
+      "price": 22670,
+      "listPrice": 22670,
+      "discountNote": "쿠팡 판매가 22,670원 (정가와 동일)",
+      "priceNote": "2026-11-29 기준",
+      "category": "kitchen",
+      "platform": "쿠팡",
+      "platformKey": "coupang",
+      "ctaLabel": "가격 확인하기",
+      "url": "https://link.coupang.com/a/i4E56RcRhc",
+      "keywords": [
+        "이노하우스",
+        "주방매트",
+        "헤링본매트",
+        "주방발매트",
+        "싱크대매트",
+        "PVC매트",
+        "미끄럼방지매트",
+        "양면매트",
+        "주방인테리어",
+        "신혼집주방",
+        "살림",
+        "주방꾸미기"
+      ],
+      "catLabel": "주방",
+      "image": "assets/products/023.jpg",
+      "popular": false
     }
   ],
   "channels": [
