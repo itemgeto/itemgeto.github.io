@@ -4,7 +4,7 @@
     "nameEn": "Geto Pick",
     "tagline": "2030 신혼부부를 위한 가성비 꿀템 큐레이션"
   },
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "pricePolicy": "표시 가격은 해당 판매처 상품 페이지에서 확인한 최대할인가(쿠폰·카드 할인 등 적용가)입니다.",
   "disclosure": "제휴 링크를 통해 구매 시 일정액의 수수료를 제공받습니다.",
   "categories": [
@@ -745,6 +745,38 @@
       ],
       "catLabel": "살림",
       "image": "assets/products/024.jpg",
+      "popular": false
+    },
+    {
+      "id": "025",
+      "name": "므어므어스튜디오 컬러랙 스틸 키친타올걸이, 화이트, 1개",
+      "model": "컬러랙 스틸 키친타올걸이 (케이스형·걸이형)",
+      "spec": "철재 · 상부장 걸이형 · 케이스형 · 가장자리 28cm · 약 1kg · 무타공(양면테이프 포함) · 화이트",
+      "price": 13890,
+      "listPrice": 17100,
+      "discountNote": "쿠팡 판매가 13,890원 (정가 17,100원, 18% 할인)",
+      "priceNote": "2026-11-30 기준",
+      "category": "kitchen",
+      "platform": "쿠팡",
+      "platformKey": "coupang",
+      "ctaLabel": "가격 확인하기",
+      "url": "https://link.coupang.com/a/i5pYf9xa8a",
+      "keywords": [
+        "므어므어스튜디오",
+        "키친타올걸이",
+        "키친타올홀더",
+        "주방수납",
+        "상부장정리",
+        "무타공걸이",
+        "주방정리",
+        "조리대정리",
+        "스틸홀더",
+        "신혼집주방",
+        "살림",
+        "주방꾸미기"
+      ],
+      "catLabel": "주방",
+      "image": "assets/products/025.jpg",
       "popular": false
     }
   ],
