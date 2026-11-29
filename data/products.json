@@ -714,6 +714,38 @@
       "catLabel": "주방",
       "image": "assets/products/023.jpg",
       "popular": false
+    },
+    {
+      "id": "024",
+      "name": "오브제탭 책모양 멀티탭 정리함, 모던마티스, 1개",
+      "model": "오브제탭 책모양 멀티탭 정리함 표준형(모던마티스)",
+      "spec": "4구 · 27 x 19 x 8.5 cm · 멀티탭 본체 24 cm 이내 · 자석 여닫이 · 케이블 홀 · 국내 제조",
+      "price": 23000,
+      "listPrice": 25200,
+      "discountNote": "쿠팡 판매가 23,000원 (정가 25,200원, 8% 할인)",
+      "priceNote": "2026-11-29 기준",
+      "category": "living",
+      "platform": "쿠팡",
+      "platformKey": "coupang",
+      "ctaLabel": "가격 확인하기",
+      "url": "https://link.coupang.com/a/i4I7IlWYcm",
+      "keywords": [
+        "오브제탭",
+        "책모양정리함",
+        "멀티탭정리함",
+        "전선정리",
+        "케이블정리함",
+        "콘센트가리개",
+        "거실수납",
+        "인테리어소품",
+        "집들이선물",
+        "신혼집살림",
+        "거실정리",
+        "살림"
+      ],
+      "catLabel": "살림",
+      "image": "assets/products/024.jpg",
+      "popular": false
     }
   ],
   "channels": [
