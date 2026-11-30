@@ -4,7 +4,7 @@
     "nameEn": "Geto Pick",
     "tagline": "2030 신혼부부를 위한 가성비 꿀템 큐레이션"
   },
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "pricePolicy": "표시 가격은 해당 판매처 상품 페이지에서 확인한 최대할인가(쿠폰·카드 할인 등 적용가)입니다.",
   "disclosure": "제휴 링크를 통해 구매 시 일정액의 수수료를 제공받습니다.",
   "categories": [
@@ -777,6 +777,38 @@
       ],
       "catLabel": "주방",
       "image": "assets/products/025.jpg",
+      "popular": false
+    },
+    {
+      "id": "026",
+      "name": "코멧 키친 접이식 레인지 가림막 아이보리 + 파우치 세트, 118 x 40 cm, 1세트",
+      "model": "코멧 키친 접이식 레인지 가림막 (아이보리 + 파우치 세트)",
+      "spec": "118 x 40 cm · 접이식 · 철재 · 아이보리 · 보관 파우치 포함 · 약 1.5 kg",
+      "price": 15890,
+      "listPrice": 29000,
+      "discountNote": "쿠팡 판매가 15,890원 (정가 29,000원, 45% 할인)",
+      "priceNote": "2026-12-01 기준",
+      "category": "kitchen",
+      "platform": "쿠팡",
+      "platformKey": "coupang",
+      "ctaLabel": "가격 확인하기",
+      "url": "https://link.coupang.com/a/i64BbqL6gS",
+      "keywords": [
+        "코멧",
+        "레인지가림막",
+        "기름튐방지",
+        "가스레인지가드",
+        "주방가림막",
+        "접이식가림막",
+        "주방청소",
+        "기름때방지",
+        "인덕션가드",
+        "신혼집주방",
+        "살림",
+        "주방꾸미기"
+      ],
+      "catLabel": "주방",
+      "image": "assets/products/026.jpg",
       "popular": false
     }
   ],
