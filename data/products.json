@@ -251,7 +251,8 @@
         "3L"
       ],
       "catLabel": "가전",
-      "image": "assets/products/008.jpg"
+      "image": "assets/products/008.jpg",
+      "popular": true
     },
     {
       "id": "009",
@@ -553,7 +554,7 @@
       ],
       "catLabel": "가구",
       "image": "assets/products/018.jpg",
-      "popular": true
+      "popular": false
     },
     {
       "id": "019",
