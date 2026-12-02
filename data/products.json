@@ -811,6 +811,37 @@
       "catLabel": "주방",
       "image": "assets/products/026.jpg",
       "popular": false
+    },
+    {
+      "id": "027",
+      "name": "스칸디아 에센셜 템바보드 호텔 LED 수납침대(매트제외) SS/Q/K/LK",
+      "model": "스칸디아 에센셜 템바보드 호텔 LED 수납침대 프레임",
+      "spec": "SS/Q/K/LK · 화이트/애쉬 · 헤드보드 LED 듀얼 무드등 · 내장 콘센트 · 하부 수납서랍",
+      "price": 279000,
+      "listPrice": 1019000,
+      "discountNote": "오늘의집 쿠폰할인가 279,000원 (정가 1,019,000원, 71% 할인)",
+      "priceNote": "2026-12-02 기준 · 착불 배송비 별도",
+      "category": "furniture",
+      "platform": "오늘의집",
+      "platformKey": "ohou",
+      "ctaLabel": "가격 확인하기",
+      "url": "https://ozip.me/erAP9pp?af",
+      "keywords": [
+        "스칸디아",
+        "수납침대",
+        "호텔침대",
+        "LED침대",
+        "템바보드침대",
+        "무드등침대",
+        "침대프레임",
+        "신혼집침대",
+        "침실인테리어",
+        "서랍침대",
+        "신혼가구"
+      ],
+      "catLabel": "가구",
+      "image": "assets/products/027.jpg",
+      "popular": false
     }
   ],
   "channels": [
