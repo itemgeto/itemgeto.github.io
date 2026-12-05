@@ -842,6 +842,37 @@
       "catLabel": "가구",
       "image": "assets/products/027.jpg",
       "popular": false
+    },
+    {
+      "id": "028",
+      "name": "쿠쿠 무회전 플랫타입 스팀청소 다이얼식 전자레인지 25L, CMW-SF2510EW",
+      "model": "CMW-SF2510EW",
+      "spec": "25L · 무회전 플랫 · 다이얼식 · 화이트계열 · 가용용량 23L",
+      "price": 122000,
+      "listPrice": 122000,
+      "discountNote": "쿠팡 판매가 122,000원 · 로켓배송 무료배송",
+      "priceNote": "2026-12-05 기준",
+      "category": "appliance",
+      "platform": "쿠팡",
+      "platformKey": "coupang",
+      "ctaLabel": "가격 확인하기",
+      "url": "https://link.coupang.com/a/jdXOnGZHjg",
+      "keywords": [
+        "쿠쿠",
+        "전자레인지",
+        "무회전전자레인지",
+        "플랫전자레인지",
+        "CMW-SF2510EW",
+        "25L전자레인지",
+        "스팀청소",
+        "다이얼식",
+        "신혼가전",
+        "주방가전",
+        "자취가전"
+      ],
+      "catLabel": "가전",
+      "image": "assets/products/028.jpg",
+      "popular": false
     }
   ],
   "channels": [
