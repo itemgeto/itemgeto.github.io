@@ -873,6 +873,38 @@
       "catLabel": "가전",
       "image": "assets/products/028.jpg",
       "popular": false
+    },
+    {
+      "id": "029",
+      "name": "로티홈시스 네모 쇼핑 접이식 카트, 네츄럴크림",
+      "model": "로티홈시스 네모프리미엄 쇼핑 접이식 카트",
+      "spec": "440 x 350 x 965 mm · 접었을 때 440 x 105 mm · PP · 약 3.6kg · 바퀴 4개 360도 회전 · 일체형 뚜껑 · 풋 브레이크",
+      "price": 25930,
+      "listPrice": 49900,
+      "discountNote": "쿠팡 판매가 33,900원에서 와우쿠폰 7,970원 적용가 (정가 49,900원, 48% 할인)",
+      "priceNote": "2026-12-06 기준",
+      "category": "living",
+      "platform": "쿠팡",
+      "platformKey": "coupang",
+      "ctaLabel": "가격 확인하기",
+      "url": "https://link.coupang.com/a/jf9sqWzipg",
+      "keywords": [
+        "로티홈시스",
+        "네모카트",
+        "접이식카트",
+        "쇼핑카트",
+        "장바구니카트",
+        "폴딩카트",
+        "장보기카트",
+        "시장카트",
+        "핸드카트",
+        "자취살림",
+        "신혼살림",
+        "로켓배송"
+      ],
+      "catLabel": "살림",
+      "image": "assets/products/029.jpg",
+      "popular": false
     }
   ],
   "channels": [
