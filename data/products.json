@@ -905,6 +905,38 @@
       "catLabel": "살림",
       "image": "assets/products/029.jpg",
       "popular": false
+    },
+    {
+      "id": "030",
+      "name": "브리사 무선 오토클리커 9구 자동 터치기",
+      "model": "SPC-AC02",
+      "spec": "9구 동시 연결 · 충전식 무선 · 패턴 설정·메모리 기능 · 흡착패드·홀더(집게) · 안드로이드/iOS",
+      "price": 15800,
+      "listPrice": 39000,
+      "discountNote": "정가 39,000원에서 59% 할인 15,900원, 네이버쇼핑 쿠폰 적용가 15,800원 · 배송비 3,000원(100,000원 이상 무료)",
+      "category": "living",
+      "platform": "네이버쇼핑",
+      "platformKey": "naver",
+      "ctaLabel": "가격 확인하기",
+      "url": "https://naver.me/FRoKqGuM",
+      "keywords": [
+        "브리사",
+        "오토클리커",
+        "자동클릭",
+        "클릭커",
+        "터치기",
+        "9구",
+        "9포트",
+        "무선오토클리커",
+        "티켓팅",
+        "콜잡이",
+        "게임매크로",
+        "태블릿터치",
+        "신혼살림"
+      ],
+      "catLabel": "살림",
+      "image": "assets/products/030.jpg",
+      "popular": false
     }
   ],
   "channels": [
