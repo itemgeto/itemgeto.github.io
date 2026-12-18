@@ -968,6 +968,36 @@
       "catLabel": "살림",
       "image": "assets/products/031.jpg",
       "popular": false
+    },
+    {
+      "id": "032",
+      "name": "캐치웰 CX PRO 매직타워 N 무선청소기 + 물걸레 키트 세트, 알리숨 화이트",
+      "model": "CX PRO 매직타워 N (CX PRO N)",
+      "spec": "520W BLDC · 자동 먼지비움 3L 타워 · 최대 60분 · 먼지통 0.5L · 2.4kg · 170 x 870 x 170 mm · 물걸레 키트 포함",
+      "price": 313000,
+      "discountNote": "쿠팡 판매가 313,000원 · 로켓배송 무료배송",
+      "category": "appliance",
+      "platform": "쿠팡",
+      "platformKey": "coupang",
+      "ctaLabel": "가격 확인하기",
+      "url": "https://link.coupang.com/a/jzUqe2E0nA",
+      "keywords": [
+        "캐치웰",
+        "매직타워N",
+        "CX PRO 매직타워 N",
+        "무선청소기",
+        "자동먼지비움",
+        "물걸레키트",
+        "3L 먼지봉투",
+        "삼성SDI 배터리",
+        "520W",
+        "신혼집청소기",
+        "신혼가전",
+        "알리숨화이트"
+      ],
+      "catLabel": "가전",
+      "image": "assets/products/032.jpg",
+      "popular": false
     }
   ],
   "channels": [
