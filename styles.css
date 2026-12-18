@@ -164,6 +164,26 @@ button { font-family: inherit; }
   letter-spacing: -.01em;
 }
 
+/* ---------- partner banner ---------- */
+.partner-banner {
+  display: flex;
+  justify-content: center;
+  margin: 12px 16px 0;
+}
+
+.partner-banner a {
+  display: block;
+  max-width: 100%;
+  line-height: 0;
+}
+
+.partner-banner img {
+  display: block;
+  width: 320px;
+  max-width: 100%;
+  height: auto;
+}
+
 /* ---------- category bar ---------- */
 .catbar {
   display: grid;
