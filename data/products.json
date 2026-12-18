@@ -937,6 +937,37 @@
       "catLabel": "살림",
       "image": "assets/products/030.jpg",
       "popular": false
+    },
+    {
+      "id": "031",
+      "name": "구스페리 무소음 3세대 오토클리커 택시 배달 콜 자동터치기, 블랙",
+      "model": "B-03",
+      "spec": "107단 속도조절 · 3가지 클릭 모드 · LED 디스플레이 · 180° 회전 · C타입 충전 · 무소음 클릭 · 36 x 20 x 98 mm · 본품 + 충전 케이블",
+      "price": 12900,
+      "discountNote": "쿠팡 판매가 12,900원 · 로켓배송 무료배송",
+      "category": "living",
+      "platform": "쿠팡",
+      "platformKey": "coupang",
+      "ctaLabel": "가격 확인하기",
+      "url": "https://link.coupang.com/a/jzwGXsN9vU",
+      "keywords": [
+        "구스페리",
+        "오토클리커",
+        "자동클릭",
+        "클릭커",
+        "자동터치기",
+        "무소음",
+        "3세대",
+        "무선오토클리커",
+        "택시콜잡이",
+        "배달콜",
+        "티켓팅",
+        "태블릿터치",
+        "신혼살림"
+      ],
+      "catLabel": "살림",
+      "image": "assets/products/031.jpg",
+      "popular": false
     }
   ],
   "channels": [
