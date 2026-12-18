@@ -184,6 +184,11 @@ button { font-family: inherit; }
   height: auto;
 }
 
+/* 하단 배너 : 상품 목록 아래·푸터 위, 고정 탭바에 가리지 않도록 .shell 하단 여백 안에 둠 */
+.partner-banner-bottom {
+  margin: 24px 16px 0;
+}
+
 /* ---------- category bar ---------- */
 .catbar {
   display: grid;
