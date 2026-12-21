@@ -2,7 +2,7 @@
  * data/products.json 하나만 고치면 목록이 바뀝니다.
  * 구조: { brand, updatedAt, disclosure, categories[], products[], channels[] }
  *   products[].image    → 카드 메인 이미지 (assets/products/{id}.jpg)
- *   products[].category → all/appliance/kitchen/furniture/living
+ *   products[].category → all/appliance/kitchen/furniture/living/diet/digital
  *   products[].popular  → true 인 상품은 '인기 꿀템' 섹션에 노출 (GA4 클릭 순위로 교체)
  */
 (function () {
@@ -51,7 +51,9 @@
     appliance: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="3" width="13" height="18" rx="2.6"/><line x1="12" y1="3" x2="12" y2="21"/><line x1="8.6" y1="7" x2="8.6" y2="10"/><line x1="8.6" y1="14" x2="8.6" y2="16"/></svg>',
     kitchen: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 10.5h13v5.2a4.3 4.3 0 0 1-4.3 4.3h-4.4a4.3 4.3 0 0 1-4.3-4.3z"/><path d="M8.8 10.5V8.2a3.2 3.2 0 0 1 6.4 0v2.3"/><line x1="2.6" y1="13.4" x2="5.5" y2="13.4"/><line x1="18.5" y1="13.4" x2="21.4" y2="13.4"/></svg>',
     furniture: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11.6V9a2.8 2.8 0 0 1 2.8-2.8h8.4A2.8 2.8 0 0 1 19 9v2.6"/><path d="M3.4 12.4a2.1 2.1 0 0 1 4.2 0v2.2h8.8v-2.2a2.1 2.1 0 0 1 4.2 0v4.5a1.9 1.9 0 0 1-1.9 1.9H5.3a1.9 1.9 0 0 1-1.9-1.9z"/></svg>',
-    living: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.2 8.6h5.6V19a2 2 0 0 1-2 2h-1.6a2 2 0 0 1-2-2z"/><path d="M10.6 8.6V5.4h2.8v3.2"/><line x1="13.4" y1="6.2" x2="19" y2="6.2"/><line x1="16.2" y1="3.4" x2="16.2" y2="4.6"/><line x1="18.4" y1="3.6" x2="18.4" y2="4.8"/></svg>'
+    living: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.2 8.6h5.6V19a2 2 0 0 1-2 2h-1.6a2 2 0 0 1-2-2z"/><path d="M10.6 8.6V5.4h2.8v3.2"/><line x1="13.4" y1="6.2" x2="19" y2="6.2"/><line x1="16.2" y1="3.4" x2="16.2" y2="4.6"/><line x1="18.4" y1="3.6" x2="18.4" y2="4.8"/></svg>',
+    diet: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8.6c-1.3-1.2-3.4-1.3-4.8-.1-1.8 1.5-2 4.8-.5 7.5 1.1 2.1 2.7 4.3 4.4 4.3.6 0 1.1-.3 1.5-.5.3-.1.5-.1.8-.1s.5 0 .8.1c.4.2.9.5 1.5.5 1.7 0 3.3-2.2 4.4-4.3 1.5-2.7 1.3-6-.5-7.5-1.4-1.2-3.5-1.1-4.8.1-.9.8-1.9.8-2.8 0z"/><path d="M12 8.2c.1-2 1.4-3.5 3.4-4.2"/><path d="M13.2 6.4c1.1-1.3 2.7-1.8 4.1-1.4-.5 1.5-2 2.4-3.6 2.1"/></svg>',
+    digital: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.8" y="4.6" width="14.4" height="10.4" rx="2"/><path d="M2.8 18.8h18.4"/><line x1="9.6" y1="18.8" x2="14.4" y2="18.8"/></svg>'
   };
 
   /* ---------- helpers ---------- */

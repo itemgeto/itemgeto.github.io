@@ -4,7 +4,7 @@
     "nameEn": "Geto Pick",
     "tagline": "2030 신혼부부를 위한 가성비 꿀템 큐레이션"
   },
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "pricePolicy": "표시 가격은 해당 판매처 상품 페이지에서 확인한 최대할인가(쿠폰·카드 할인 등 적용가)입니다.",
   "disclosure": "제휴 링크를 통해 구매 시 일정액의 수수료를 제공받습니다.",
   "categories": [
@@ -27,6 +27,14 @@
     {
       "id": "living",
       "label": "살림"
+    },
+    {
+      "id": "diet",
+      "label": "다이어트"
+    },
+    {
+      "id": "digital",
+      "label": "디지털·테크"
     }
   ],
   "products": [
@@ -81,7 +89,7 @@
         "거실커튼",
         "2개입"
       ],
-      "catLabel": "생활용품",
+      "catLabel": "살림",
       "image": "assets/products/002.jpg"
     },
     {
@@ -107,7 +115,7 @@
         "80매",
         "섬유유연제"
       ],
-      "catLabel": "생활용품",
+      "catLabel": "살림",
       "image": "assets/products/003.jpg"
     },
     {
@@ -134,7 +142,7 @@
         "3M",
         "5개"
       ],
-      "catLabel": "생활용품",
+      "catLabel": "살림",
       "image": "assets/products/004.jpg"
     },
     {
@@ -279,7 +287,7 @@
         "수전",
         "정수"
       ],
-      "catLabel": "생활용품",
+      "catLabel": "살림",
       "image": "assets/products/009.jpg"
     },
     {
@@ -369,7 +377,7 @@
         "4개",
         "신혼집살림"
       ],
-      "catLabel": "생활용품",
+      "catLabel": "살림",
       "image": "assets/products/012.jpg"
     },
     {
@@ -429,7 +437,7 @@
         "패딩보관",
         "신혼집살림"
       ],
-      "catLabel": "생활용품",
+      "catLabel": "살림",
       "image": "assets/products/014.jpg"
     },
     {
@@ -489,7 +497,7 @@
         "옷장수납",
         "신혼집살림"
       ],
-      "catLabel": "생활용품",
+      "catLabel": "살림",
       "image": "assets/products/016.jpg",
       "popular": true
     },
@@ -521,7 +529,7 @@
         "신혼주방",
         "신혼집살림"
       ],
-      "catLabel": "주방용품",
+      "catLabel": "주방",
       "image": "assets/products/017.jpg"
     },
     {
@@ -584,7 +592,7 @@
         "신혼주방",
         "신혼집살림"
       ],
-      "catLabel": "주방용품",
+      "catLabel": "주방",
       "image": "assets/products/019.jpg",
       "popular": true
     },
@@ -915,7 +923,7 @@
       "listPrice": 39000,
       "discountNote": "정가 39,000원에서 59% 할인 15,900원 · 배송비 3,000원(100,000원 이상 무료)",
       "priceNote": "2026-12-19 기준",
-      "category": "living",
+      "category": "digital",
       "platform": "네이버쇼핑",
       "platformKey": "naver",
       "ctaLabel": "가격 확인하기",
@@ -935,7 +943,7 @@
         "태블릿터치",
         "신혼살림"
       ],
-      "catLabel": "살림",
+      "catLabel": "디지털·테크",
       "image": "assets/products/030.jpg",
       "popular": false
     },
@@ -946,7 +954,7 @@
       "spec": "107단 속도조절 · 3가지 클릭 모드 · LED 디스플레이 · 180° 회전 · C타입 충전 · 무소음 클릭 · 36 x 20 x 98 mm · 본품 + 충전 케이블",
       "price": 12900,
       "discountNote": "쿠팡 판매가 12,900원 · 로켓배송 무료배송",
-      "category": "living",
+      "category": "digital",
       "platform": "쿠팡",
       "platformKey": "coupang",
       "ctaLabel": "가격 확인하기",
@@ -966,7 +974,7 @@
         "태블릿터치",
         "신혼살림"
       ],
-      "catLabel": "살림",
+      "catLabel": "디지털·테크",
       "image": "assets/products/031.jpg",
       "popular": false
     },
@@ -1008,7 +1016,7 @@
       "price": 10900,
       "listPrice": 16500,
       "discountNote": "정가 16,500원에서 34% 할인 10,900원 · 무료배송(CJ대한통운/롯데택배) · 구매수량 최대 10개",
-      "category": "kitchen",
+      "category": "diet",
       "platform": "캐치셀",
       "platformKey": "catchsell",
       "ctaLabel": "가격 확인하기",
@@ -1028,7 +1036,7 @@
         "무칼로리",
         "탄산음료"
       ],
-      "catLabel": "식음료",
+      "catLabel": "다이어트",
       "image": "assets/products/033.jpg",
       "popular": false
     },
@@ -1040,7 +1048,7 @@
       "price": 20980,
       "listPrice": 43000,
       "discountNote": "정가 43,000원에서 51% 할인 20,980원(쿠팡 와우회원가 · 일반회원가 24,690원) · 로켓배송 무료배송",
-      "category": "kitchen",
+      "category": "diet",
       "platform": "쿠팡",
       "platformKey": "coupang",
       "ctaLabel": "가격 확인하기",
@@ -1061,7 +1069,7 @@
         "크런치그래놀라",
         "단백질 보충"
       ],
-      "catLabel": "식음료",
+      "catLabel": "다이어트",
       "image": "assets/products/034.jpg",
       "popular": false
     },
@@ -1073,7 +1081,7 @@
       "price": 393840,
       "listPrice": 437600,
       "discountNote": "정가 437,600원에서 10% 할인 393,840원 · 배송비 5,000원(제주 5,000원·도서산간 10,000원 추가)",
-      "category": "living",
+      "category": "diet",
       "platform": "네이버쇼핑",
       "platformKey": "naver",
       "ctaLabel": "가격 확인하기",
@@ -1093,7 +1101,7 @@
         "헬씨위아",
         "다이어트"
       ],
-      "catLabel": "건강",
+      "catLabel": "다이어트",
       "image": "assets/products/035.jpg",
       "popular": false
     }
