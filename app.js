@@ -422,7 +422,7 @@
     if (data.pricePolicy) parts.push(data.pricePolicy);
     if (data.updatedAt) parts.push('가격 확인 기준일 ' + data.updatedAt);
     parts.push('표기 가격·재고는 판매처 사정에 따라 변동될 수 있습니다.');
-    parts.push('링크는 제휴 링크이며, 구매 시 게토픽이 일정액의 수수료를 받습니다.');
+    parts.push('쿠팡 파트너스 등 제휴 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.');
     el.footerNote.textContent = parts.join(' · ');
   }
 
