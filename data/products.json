@@ -4,7 +4,7 @@
     "nameEn": "Geto Pick",
     "tagline": "2030 신혼부부를 위한 가성비 꿀템 큐레이션"
   },
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "pricePolicy": "표시 가격은 해당 판매처 상품 페이지에서 확인한 최대할인가(쿠폰·카드 할인 등 적용가)입니다.",
   "disclosure": "이 페이지의 상품 링크는 쿠팡 파트너스 등 제휴 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.",
   "categories": [
@@ -1102,6 +1102,38 @@
       ],
       "catLabel": "다이어트",
       "image": "assets/products/035.jpg",
+      "popular": false
+    },
+    {
+      "id": "036",
+      "name": "에어메이드 가열 살균 가습기 아쿠아마린 9002",
+      "model": "AMH-9002",
+      "spec": "9L · 복합식(가열 살균+초음파) · 최대 500mL/h · 열풍 자동 건조",
+      "price": 169000,
+      "listPrice": 279000,
+      "discountNote": "39% 할인 169,000원 (무료배송·오늘배송)",
+      "priceNote": "2026-12-24 기준",
+      "category": "appliance",
+      "platform": "네이버쇼핑",
+      "platformKey": "naver",
+      "ctaLabel": "가격 확인하기",
+      "url": "https://naver.me/50BgPz5O",
+      "keywords": [
+        "에어메이드",
+        "가습기",
+        "아쿠아마린",
+        "아쿠아마린9002",
+        "AMH-9002",
+        "복합식가습기",
+        "가열살균가습기",
+        "대용량가습기",
+        "9L가습기",
+        "열풍건조",
+        "겨울가전",
+        "신혼집가전"
+      ],
+      "catLabel": "가전",
+      "image": "assets/products/036.jpg",
       "popular": false
     }
   ],
