@@ -4,7 +4,7 @@
     "nameEn": "Geto Pick",
     "tagline": "2030 신혼부부를 위한 가성비 꿀템 큐레이션"
   },
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "pricePolicy": "표시 가격은 해당 판매처 상품 페이지에서 확인한 최대할인가(쿠폰·카드 할인 등 적용가)입니다.",
   "disclosure": "이 페이지의 상품 링크는 쿠팡 파트너스 등 제휴 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.",
   "categories": [
@@ -1134,6 +1134,37 @@
       ],
       "catLabel": "가전",
       "image": "assets/products/036.jpg",
+      "popular": false
+    },
+    {
+      "id": "037",
+      "name": "보바 22.5W 휴대용 보조배터리 20000mAh, VA-121, 화이트",
+      "model": "VA-121",
+      "spec": "20,000mAh(77Wh) · 최대 22.5W · LED 잔량 · 313g · 기내 반입",
+      "price": 42900,
+      "listPrice": 65900,
+      "discountNote": "쿠팡 로켓배송 42,900원",
+      "priceNote": "2026-12-25 기준",
+      "category": "digital",
+      "platform": "쿠팡",
+      "platformKey": "coupang",
+      "ctaLabel": "가격 확인하기",
+      "url": "https://link.coupang.com/a/jK1iMPrleu",
+      "keywords": [
+        "보바",
+        "VOVA",
+        "VA-121",
+        "보조배터리",
+        "20000mAh",
+        "대용량보조배터리",
+        "고속충전",
+        "22.5W",
+        "여행",
+        "기내반입",
+        "화이트"
+      ],
+      "catLabel": "디지털·테크",
+      "image": "assets/products/037.jpg",
       "popular": false
     }
   ],
