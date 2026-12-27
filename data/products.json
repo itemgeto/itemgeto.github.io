@@ -4,7 +4,7 @@
     "nameEn": "Geto Pick",
     "tagline": "2030 신혼부부를 위한 가성비 꿀템 큐레이션"
   },
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-28",
   "pricePolicy": "표시 가격은 해당 판매처 상품 페이지에서 확인한 최대할인가(쿠폰·카드 할인 등 적용가)입니다.",
   "disclosure": "이 페이지의 상품 링크는 쿠팡 파트너스 등 제휴 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.",
   "categories": [
@@ -1256,6 +1256,38 @@
       ],
       "catLabel": "주방",
       "image": "assets/products/040.jpg",
+      "popular": false
+    },
+    {
+      "id": "041",
+      "name": "홈비 브렐로 플로어 장스탠드 150 무드 램프",
+      "model": "브렐로 플로어 장스탠드 150 무드 램프",
+      "spec": "3단 밝기조절 · 헤드 터치 온오프 · 블랙/화이트(어댑터·케이블 기본제공) · KC HU10636-22008B",
+      "price": 56500,
+      "listPrice": 85000,
+      "discountNote": "33% 할인 56,500원(정가 85,000원) · 20% 쿠폰 적용 시 45,200원 · 배송비 3,000원(150,000원 이상 무료배송)",
+      "priceNote": "2026-12-28 기준",
+      "category": "living",
+      "platform": "오늘의집",
+      "platformKey": "ohou",
+      "ctaLabel": "가격 확인하기",
+      "url": "https://ozip.me/dadSF5h?af",
+      "keywords": [
+        "홈비",
+        "브렐로",
+        "브렐로 플로어 장스탠드",
+        "장스탠드",
+        "플로어스탠드",
+        "스탠드 조명",
+        "무드등",
+        "무드램프",
+        "거실조명",
+        "인테리어 조명",
+        "150",
+        "신혼집 조명"
+      ],
+      "catLabel": "살림",
+      "image": "assets/products/041.jpg",
       "popular": false
     }
   ],
