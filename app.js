@@ -249,12 +249,25 @@
     var priceRow = document.createElement('p');
     priceRow.className = 'card-price';
 
+    var hasDiscount = typeof product.listPrice === 'number' && product.listPrice > product.price &&
+      typeof product.price === 'number' && product.price > 0;
+
+    if (hasDiscount) {
+      var discountRate = Math.round((1 - product.price / product.listPrice) * 100);
+      if (discountRate > 0) {
+        var offBadge = document.createElement('span');
+        offBadge.className = 'price-off';
+        offBadge.textContent = discountRate + '%';
+        priceRow.appendChild(offBadge);
+      }
+    }
+
     var price = document.createElement('span');
     price.className = 'price-value';
     price.textContent = formatPrice(product.price) || '가격 확인';
     priceRow.appendChild(price);
 
-    if (typeof product.listPrice === 'number' && product.listPrice > product.price) {
+    if (hasDiscount) {
       var listPrice = document.createElement('span');
       listPrice.className = 'price-list';
       listPrice.textContent = formatPrice(product.listPrice);
