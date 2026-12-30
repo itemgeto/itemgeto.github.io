@@ -75,8 +75,8 @@ button { font-family: inherit; }
 .header {
   position: relative;
   background:
-    radial-gradient(230px 150px at 94% -12%, rgba(255, 179, 25, .34) 0%, rgba(255, 179, 25, 0) 72%),
-    radial-gradient(200px 120px at 2% 108%, rgba(85, 135, 255, .22) 0%, rgba(85, 135, 255, 0) 70%),
+    radial-gradient(210px 120px at 100% -28%, rgba(255, 196, 70, .30) 0%, rgba(255, 196, 70, 0) 70%),
+    radial-gradient(240px 140px at 0% 110%, rgba(90, 140, 255, .22) 0%, rgba(90, 140, 255, 0) 70%),
     linear-gradient(158deg, #17306A 0%, var(--navy) 60%, #0B1834 100%);
   padding: 16px 16px 18px;
   overflow: hidden;
