@@ -4,7 +4,7 @@
     "nameEn": "Geto Pick",
     "tagline": "2030 신혼부부를 위한 가성비 꿀템 큐레이션"
   },
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2027-01-01",
   "pricePolicy": "표시 가격은 해당 판매처 상품 페이지에서 확인한 최대할인가(쿠폰·카드 할인 등 적용가)입니다.",
   "disclosure": "이 페이지의 상품 링크는 쿠팡 파트너스, 네이버 쇼핑커넥트, 오늘의집 큐레이터 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "categories": [
@@ -1320,6 +1320,37 @@
       ],
       "catLabel": "살림",
       "image": "assets/products/042.jpg",
+      "popular": false
+    },
+    {
+      "id": "043",
+      "name": "카누 바리스타 브리즈 캡슐커피머신 + 웰컴 캡슐 키트",
+      "model": "DSB-DN",
+      "spec": "폭 110mm 초슬림 · 20bar · 물통 0.9L · 1400W · 예열 30초 · 추출량 조절 · 자동세척 · 카누 전용 캡슐 호환 · 무게 3.7kg · 110 × 260 × 338 mm",
+      "price": 80100,
+      "discountNote": "쿠팡 로켓배송 80,100원 · 웰컴 캡슐 키트 포함",
+      "priceNote": "2027-01-01 기준",
+      "category": "kitchen",
+      "platform": "쿠팡",
+      "platformKey": "coupang",
+      "ctaLabel": "가격 확인하기",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6057838&pageKey=7600290273&itemId=20103609697&vendorItemId=84884171163&traceid=V0-153-ce4d96328c526427&requestid=20270101101904811079332873&token=31850C%7CMIXED&pt=0&slot=1",
+      "keywords": [
+        "카누",
+        "KANU",
+        "바리스타",
+        "브리즈",
+        "카누 바리스타 브리즈",
+        "캡슐커피머신",
+        "캡슐커피 머신",
+        "커피머신",
+        "홈카페",
+        "웰컴 캡슐 키트",
+        "DSB-DN",
+        "신혼집 가전"
+      ],
+      "catLabel": "주방",
+      "image": "assets/products/043.jpg",
       "popular": false
     }
   ],
