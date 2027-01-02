@@ -1352,6 +1352,37 @@
       "catLabel": "주방",
       "image": "assets/products/043.jpg",
       "popular": false
+    },
+    {
+      "id": "044",
+      "name": "루메나 온풍기 WARMER POT PRO",
+      "model": "WARMER POT PRO",
+      "spec": "1단계 500W / 2단계 1,500W · 세라믹 PTC 히터 · 2단계 풍량 · 상하 각도 조절 · 타이머 최대 8시간 · Quick Off · 워셔블 먼지필터 · 전도·과열 방지 · 자동 전원 차단 · 1.6kg · 182 × 187 × 250 mm · KC SU072766-23001",
+      "price": 68820,
+      "discountNote": "쿠팡 로켓배송 68,820원",
+      "priceNote": "2027-01-02 기준",
+      "category": "appliance",
+      "platform": "쿠팡",
+      "platformKey": "coupang",
+      "ctaLabel": "가격 확인하기",
+      "url": "https://link.coupang.com/a/jYgYNxNpdY",
+      "keywords": [
+        "루메나",
+        "LUMENA",
+        "워머팟 프로",
+        "WARMER POT PRO",
+        "루메나 온풍기",
+        "미니 온풍기",
+        "온풍기",
+        "PTC 히터",
+        "전기 히터",
+        "캠핑 온풍기",
+        "가정용 온풍기",
+        "신혼집 가전"
+      ],
+      "catLabel": "가전",
+      "image": "assets/products/044.jpg",
+      "popular": false
     }
   ],
   "channels": [
